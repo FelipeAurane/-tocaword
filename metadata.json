@@ -1,0 +1,6 @@
+{
+  "name": "Lulu World",
+  "description": "Um mundo colorido e acolhedor de simulação de vida infantil para criar histórias, explorar ambientes 2.5D, personalizar personagens e brincar livremente.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
